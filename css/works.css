@@ -1,0 +1,50 @@
+.works-page{--works-ink:#240637}
+.works-banner{position:relative;overflow:hidden;background:linear-gradient(108deg,#29083e 0%,#31104b 62%,#24143e 100%)}
+.works-banner:after{content:"";position:absolute;width:300px;height:300px;right:5%;top:-170px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05;pointer-events:none}
+.works-banner>*{position:relative;z-index:1}
+.works-type-filters{border-top:1px solid #edf1f7;margin-top:13px;padding-top:17px}
+.works-type-filters button.is-active{background:#facc15;color:#3b0764}
+.works-card-image img,.works-feature-visual>img{display:block;width:100%;height:100%;object-fit:cover}
+.works-art-cover{height:100%;width:100%;min-height:190px;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;overflow:hidden;position:relative;color:#fff;background:radial-gradient(ellipse at 88% 12%,#8e56ae 0,transparent 40%),linear-gradient(145deg,#3c1557,#200832 70%)}
+.works-art-cover:before,.works-art-cover:after{content:"";position:absolute;border:1px solid #ffffff32;border-radius:50%;pointer-events:none}
+.works-art-cover:before{width:220px;height:220px;right:-76px;top:-90px}
+.works-art-cover:after{width:150px;height:150px;right:-40px;top:-55px}
+.works-art-cover>span,.works-art-cover>strong,.works-art-cover>small{position:relative;z-index:1}
+.works-art-cover>span{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#fde047;font-weight:800}
+.works-art-cover>strong{font-size:clamp(18px,2.2vw,27px);line-height:1.35;letter-spacing:-.4px;max-width:480px}
+.works-art-cover>small{font-size:9px;letter-spacing:1px;color:#dfd0ea;margin-top:5px}
+.works-art-cover.is-large{min-height:300px;padding:clamp(30px,6vw,70px)}
+.works-art-cover.is-large>strong{font-size:clamp(26px,4vw,48px);max-width:760px}
+.works-art-cover.is-large>span{font-size:12px}
+.works-feature-visual{min-height:350px;background:#260a3b}
+.works-feature-visual .works-art-cover{min-height:100%;height:100%;padding:45px}
+.works-feature-visual>span{z-index:2}
+.works-feature .news-feature-body>p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.works-card-image .works-art-cover{transition:transform .25s}
+.news-card:hover .works-art-cover{transform:scale(1.025)}
+.works-article-heading h1{max-width:850px}
+.works-type-label{display:inline-block;margin-left:8px;color:#6b1599;background:#faf5ff;border:1px solid #eadcf3;border-radius:6px;padding:5px 11px;font-size:11px;font-weight:700;vertical-align:middle}
+.works-article-cover{background:#f5f0f8;border-radius:14px;overflow:hidden}
+.works-article-cover>img{display:block;width:100%;max-height:620px;object-fit:cover}
+.works-article-cover>.works-art-cover{min-height:390px}
+.works-article-cover figcaption{padding:12px 18px;background:#faf9fc}
+.works-cta .news-register{display:inline-flex;align-items:center;text-decoration:none}
+.works-pagination{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:28px auto 12px}
+.works-page-button{min-width:40px;height:40px;padding:0 13px;border:1px solid #e5d4f0;border-radius:9px;background:#fff;color:#3b0764;font-size:13px;font-weight:700}
+.works-page-button:hover:not(:disabled){background:#faf5ff;border-color:#c9a8e0}
+.works-page-button.is-active{border-color:#3b0764;background:#3b0764;color:#fff}
+.works-page-button:disabled{opacity:.45;cursor:not-allowed}
+.works-page-ellipsis{padding:0 3px;color:#7a6689}
+@media(max-width:767px){
+  .works-banner:after{right:-150px;top:-170px}
+  .works-type-filters{margin-top:10px;padding-top:14px}
+  .works-feature-visual{min-height:220px}
+  .works-feature-visual .works-art-cover{min-height:220px;padding:26px}
+  .works-art-cover.is-large{min-height:230px;padding:30px 24px}
+  .works-art-cover.is-large>strong{font-size:29px}
+  .works-type-label{margin:8px 0 0}
+  .works-article-cover>.works-art-cover{min-height:240px}
+  .works-pagination{gap:6px;margin-top:22px}
+  .works-page-button{min-width:36px;height:38px;padding:0 10px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.works-card-image .works-art-cover{transition:none}}

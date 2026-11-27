@@ -1,0 +1,204 @@
+.sidebar-note {
+  margin: 0;
+  padding: 12px 14px 0;
+  color: #a489b8;
+  font-size: 10px;
+}
+
+.topbar-divider {
+  margin: 0 10px;
+  color: #c4b5d1;
+}
+
+.editor.editor-xl {
+  width: min(1120px, calc(100% - 32px));
+}
+
+.rich-editor-shell {
+  overflow: hidden;
+  border: 1px solid #dce0e8;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.rich-editor-shell:focus-within {
+  border-color: #9333ea;
+  box-shadow: 0 0 0 3px #9333ea12;
+}
+
+.rich-editor-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 9px 12px;
+  border-bottom: 1px solid #ece8f0;
+  background: #fbfaff;
+}
+
+.rich-editor-toolbar .rich-block-select {
+  display: block;
+  flex: 0 0 142px;
+  width: 142px;
+  min-width: 142px;
+  max-width: 142px;
+  height: 32px;
+  margin: 0;
+  padding: 0 27px 0 10px;
+  border: 1px solid #e8e1ed;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #554762;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.rich-editor-toolbar button {
+  display: inline-flex;
+  min-width: 34px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #554762;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.rich-editor-toolbar button:hover,
+.rich-editor-toolbar button:focus-visible {
+  border-color: #e7d9f2;
+  background: #f1e8f8;
+  color: #581c87;
+}
+
+.rich-editor-toolbar svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-mark svg {
+  width: 30px;
+  height: 30px;
+}
+
+.stat-icon svg,
+.category-card > .stat-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.table-thumb svg {
+  width: 18px;
+  height: 18px;
+}
+
+.rich-editor-divider {
+  width: 1px;
+  height: 20px;
+  margin: 0 3px;
+  background: #e3dce9;
+}
+
+.rich-editor {
+  min-height: 320px;
+  max-height: 70vh;
+  overflow-y: auto;
+  resize: vertical;
+  padding: 17px 18px;
+  color: #303347;
+  font-size: 13px;
+  line-height: 1.8;
+  outline: none;
+  overflow-wrap: anywhere;
+}
+
+.rich-editor:empty::before {
+  color: #8991a0;
+  content: "Tulis isi berita di sini…";
+  pointer-events: none;
+}
+
+.rich-editor p,
+.rich-editor h2,
+.rich-editor h3,
+.rich-editor blockquote,
+.rich-editor ul,
+.rich-editor ol {
+  margin: 0 0 10px;
+}
+
+.rich-editor h2,
+.rich-editor h3,
+.rich-editor h4 {
+  color: #32114e;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.rich-editor h1 {
+  margin: 0 0 12px;
+  color: #32114e;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.rich-editor h4 {
+  font-size: 15px;
+}
+
+.rich-editor blockquote {
+  border-left: 3px solid #d9c1e9;
+  padding-left: 13px;
+  color: #665b70;
+}
+
+.rich-editor ul,
+.rich-editor ol {
+  padding-left: 25px;
+}
+
+.rich-editor a {
+  color: #7e22ce;
+  text-decoration: underline;
+}
+
+.rich-editor-shell + .field-help {
+  margin-top: 7px;
+}
+
+@media (max-width: 767px) {
+  .editor.editor-xl {
+    width: calc(100% - 20px);
+    max-height: calc(100dvh - 20px);
+  }
+
+  .rich-editor-toolbar {
+    gap: 3px;
+    padding: 8px;
+  }
+
+  .rich-editor-toolbar .rich-block-select {
+    flex-basis: 130px;
+    width: 130px;
+    min-width: 130px;
+    max-width: 130px;
+  }
+
+  .rich-editor {
+    min-height: 240px;
+    max-height: 60vh;
+  }
+}

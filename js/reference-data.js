@@ -1,0 +1,1 @@
+window.PAGE_DATA = {"menus":{"Profil":"tpl-menu-profil","Program Unggulan":"tpl-menu-program-unggulan","Informasi PSB":"tpl-menu-informasi-psb"},"modals":{"register":"tpl-modal-register","facilities":"tpl-modal-facilities","alumni":"tpl-modal-alumni","brochure":"tpl-modal-brochure","fees":"tpl-modal-fees","faq":"tpl-modal-faq","contact":"tpl-modal-contact"}};
