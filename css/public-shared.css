@@ -1,0 +1,24 @@
+/* Header/footer use the exact same utilities, font, and markup as index.html. */
+header,footer{font-family:var(--site-font-sans)}
+.public-content{font-family:var(--site-font-sans)!important}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/jakarta-3.woff2') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/jakarta-6.woff2') format('truetype');font-weight:700;font-display:swap}
+.public-content{padding-top:80px;min-height:70vh}
+.public-content .container{width:min(1216px,calc(100% - 48px))}
+.public-content .public-hero{background:#faf9fc;border-bottom:1px solid #f0e9f7;padding:64px 0 48px}
+.public-content .public-hero h1{font-size:36px;font-weight:800;letter-spacing:-1px;color:#3b0764}
+.public-content .public-hero p{font-size:14px;line-height:1.8;color:#64748b}
+.public-content .card-body h2{font-weight:800;color:#3b0764}
+.public-content .card-body{padding:22px}
+.public-content .content-card>a{display:block;height:100%}
+.public-content .card-footer{padding-top:15px}
+.public-content #result-count{margin-bottom:18px}
+.public-content .article h1{font-weight:800;color:#3b0764}
+.public-content .chip{border-radius:8px}
+.public-content .chip.active{background:#581c87}
+@media(max-width:767px){.public-content{padding-top:64px}.public-content .container{width:calc(100% - 32px)}.public-content .public-hero{padding:36px 0}.public-content .public-hero h1{font-size:28px}}
+
+
+/* Match the main index.html typography across public content pages. */
+html, body, body * { font-family: "Plus Jakarta Sans", sans-serif; }
+button, input, select, textarea { font: inherit; }

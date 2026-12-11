@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="assets/BADGE__2__1a6716d8.png">
+    <link rel="apple-touch-icon" href="assets/BADGE__2__1a6716d8.png">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard Pengelola | Ma’had Al-Firqoh An-Najiyah</title>
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="css/dashboard-settings.css">
+    <link rel="stylesheet" href="css/dashboard-editor.css">
+    
+    
+    <link rel="stylesheet" href="css/loader.css">
+    <script src="js/loader.js" defer></script>
+  </head>
+  <body data-section="role">
+    <div class="site-loader" hidden aria-hidden="true" data-site-loader><img class="site-loader-logo" src="assets/BADGE__2__1a6716d8.png" alt="" width="88" height="88"><div class="site-loader-brand"><strong>MA'HAD TAHFIDZUL QUR'AN</strong><span>AL-FIRQOH AN-NAJIYAH MALANG</span></div><div class="site-loader-progress"><div class="site-loader-track"><div class="site-loader-fill"></div></div><div class="site-loader-meta"><span class="site-loader-status">LOADING...</span><span class="site-loader-percent">0%</span></div></div></div>
+    <div id="app">
+      <div class="app-shell">
+        <aside class="sidebar">
+          <a class="brand" href="index.html">
+            <img src="assets/BADGE__2__1a6716d8.png" alt="Logo Ma’had">
+            <div>
+              <strong>AL-FIRQOH AN-NAJIYAH</strong><span>PORTAL PENGELOLA</span>
+            </div>
+          </a>
+          <div class="nav-label">
+            MENU UTAMA
+          </div>
+          <nav class="side-nav" aria-label="Menu dashboard">
+            <a href="dashboard.html" data-section="dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-layout-dashboard" aria-hidden="true">
+              <rect width="7" height="9" x="3" y="3" rx="1"></rect>
+              <rect width="7" height="5" x="14" y="3" rx="1"></rect>
+              <rect width="7" height="9" x="14" y="12" rx="1"></rect>
+              <rect width="7" height="5" x="3" y="16" rx="1"></rect>
+            </svg>Dashboard</a><a href="dashboard-kategori.html" data-section="kategori"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-layers" aria-hidden="true">
+              <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path>
+              <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+              <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+            </svg>Kategori Karya</a><a href="dashboard-karya.html" data-section="karya"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-images" aria-hidden="true">
+              <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16"></path>
+              <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"></path>
+              <circle cx="13" cy="7" r="1" fill="currentColor"></circle>
+              <rect x="8" y="2" width="14" height="14" rx="2"></rect>
+            </svg>Karya Siswa</a><a href="dashboard-berita.html" data-section="berita"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-newspaper" aria-hidden="true">
+              <path d="M15 18h-5"></path>
+              <path d="M18 14h-8"></path>
+              <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path>
+              <rect width="8" height="4" x="10" y="6" rx="1"></rect>
+            </svg>Berita</a>
+            <div class="nav-label settings-nav-label">
+              PENGATURAN
+            </div>
+            <a href="dashboard-permission.html" data-section="permission"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-key-round" aria-hidden="true">
+              <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"></path>
+              <circle cx="16.5" cy="7.5" r=".5" fill="currentColor"></circle>
+            </svg>Permission</a><a href="dashboard-role.html" data-section="role"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-shield-check" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>Role</a><a href="dashboard-user.html" data-section="user"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-users" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+            </svg>User</a>
+          </nav>
+          <div class="sidebar-bottom">
+            <a href="index.html">↗ Lihat Website</a><button id="logout" type="button">↪ Keluar dari Akun</button>
+            <p class="sidebar-note">
+              Mode demo • Penyimpanan lokal
+            </p>
+          </div>
+        </aside>
+        <div class="dashboard-body">
+          <header class="topbar">
+            <div class="topbar-left">
+              <button class="mobile-sidebar" type="button" aria-label="Buka menu dashboard" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true">
+                <path d="M4 5h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 19h16"></path>
+              </svg></button><span class="topbar-title">Portal Pengelola <span class="topbar-divider">/</span><span id="topbar-current">Dashboard</span></span>
+            </div>
+            <div class="topbar-right">
+              <a href="index.html" class="small muted">Lihat website ↗</a>
+              <div class="user-block">
+                <div class="avatar">
+                  AD
+                </div>
+                <div>
+                  <strong>Administrator</strong><small>Pengelola Ma’had</small>
+                </div>
+              </div>
+            </div>
+          </header>
+          <main id="main" class="dashboard-content">
+            <header class="page-heading">
+              <div>
+                <h1 id="page-title">
+                  Dashboard
+                </h1>
+                <p id="page-description">
+                  Ringkasan konten dan aktivitas publikasi ma’had.
+                </p>
+              </div>
+              <span id="page-date" class="small muted"></span><button id="page-add" class="btn" type="button" data-add hidden>＋ Tambah</button>
+            </header>
+            <div id="page-content">
+            </div>
+          </main>
+        </div>
+      </div>
+      <dialog class="editor" id="editor">
+      </dialog>
+      <div class="toast" id="toast" role="status" hidden>
+      </div>
+    </div>
+    <template id="settings-template">
+      <nav class="settings-tabs" aria-label="Pengaturan">
+        <a href="#permission" data-tab="permission">Permission</a><a href="#role" data-tab="role">Role</a><a href="#user" data-tab="user">User</a>
+      </nav>
+      <section class="panel">
+        <div class="table-tools">
+          <input id="settings-search" class="search-input" type="search" aria-label="Cari" placeholder="Cari…"><select id="settings-filter" aria-label="Filter"></select>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead data-head>
+            </thead>
+            <tbody id="settings-rows">
+            </tbody>
+          </table>
+        </div>
+        <div class="table-summary" id="settings-summary">
+        </div>
+      </section>
+    </template>
+<template id="role-row-template">
+      <tr>
+        <td>
+          <strong data-name></strong>
+        </td>
+        <td data-description>
+        </td>
+        <td>
+          <span class="badge" data-permissions></span>
+        </td>
+        <td data-users>
+        </td>
+        <td>
+          <div class="actions">
+            <button class="action-edit" type="button" data-setting-edit>Edit</button><button class="action-delete" type="button" data-setting-delete>Hapus</button>
+          </div>
+        </td>
+      </tr>
+    </template>
+<template id="setting-empty-template">
+      <tr>
+        <td data-cell>
+          <div class="empty">
+            <h3 data-title>
+            </h3>
+            <p>
+              Ubah kata kunci atau filter, atau tambahkan data baru.
+            </p>
+          </div>
+        </td>
+      </tr>
+    </template>
+<template id="settings-role-head">
+      <tr>
+        <th>
+          ROLE
+        </th>
+        <th>
+          DESKRIPSI
+        </th>
+        <th>
+          PERMISSION
+        </th>
+        <th>
+          USER
+        </th>
+        <th>
+          AKSI
+        </th>
+      </tr>
+    </template>
+<template id="setting-editor-template">
+      <div class="editor-heading">
+        <h2 data-dialog-title>
+        </h2>
+        <button type="button" data-close aria-label="Tutup formulir">×</button>
+      </div>
+      <form id="setting-form">
+        <section data-setting-fields="permission">
+          <div class="form-field">
+            <label for="setting-id">Kode permission</label><input id="setting-id" name="id" required maxlength="60" pattern="[a-z0-9._-]+" placeholder="contoh: berita.manage">
+          </div>
+          <div class="form-field">
+            <label for="setting-name">Nama permission</label><input id="setting-name" name="name" required maxlength="80">
+          </div>
+          <div class="form-field">
+            <label for="setting-description">Deskripsi</label><textarea id="setting-description" name="description" maxlength="200"></textarea>
+          </div>
+        </section>
+        <section data-setting-fields="role" hidden>
+          <div class="form-field">
+            <label for="setting-role-name">Nama role</label><input id="setting-role-name" name="name" required maxlength="60">
+          </div>
+          <div class="form-field">
+            <label for="setting-role-description">Deskripsi</label><textarea id="setting-role-description" name="description" maxlength="200"></textarea>
+          </div>
+          <fieldset class="permission-options">
+            <legend>
+              Permission untuk role ini
+            </legend>
+            <div data-permission-options>
+            </div>
+            <p data-empty-permissions class="muted small" hidden>Tambahkan permission terlebih dahulu.</p>
+          </fieldset>
+        </section>
+        <section data-setting-fields="user" hidden>
+          <div class="form-field">
+            <label for="setting-user-name">Nama user</label><input id="setting-user-name" name="name" required maxlength="80">
+          </div>
+          <div class="form-field">
+            <label for="setting-email">Email</label><input id="setting-email" name="email" required type="email" maxlength="120">
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="setting-role">Role</label><select id="setting-role" name="role" required></select>
+            </div>
+            <div class="form-field">
+              <label for="setting-status">Status</label><select id="setting-status" name="status"><option value="active">Aktif</option><option value="inactive">Nonaktif</option></select>
+            </div>
+          </div>
+        </section>
+        <div class="editor-footer">
+          <button type="button" class="btn secondary" data-cancel>Batal</button><button type="submit" class="btn" data-submit-label>Simpan</button>
+        </div>
+      </form>
+    </template>
+<template id="permission-option-template">
+      <label class="check"><input type="checkbox" name="permission"><span><strong data-name></strong><small data-description></small></span></label>
+    </template>
+<template id="delete-dialog-template">
+      <div class="editor-heading">
+        <h2 data-dialog-title>
+        </h2>
+        <button type="button" data-close aria-label="Tutup">×</button>
+      </div>
+      <div class="confirm-copy">
+        <p data-confirm-copy>
+        </p>
+        <div class="editor-footer">
+          <button type="button" class="btn secondary" data-cancel>Batal</button><button type="button" class="btn danger" data-confirm>Ya, Hapus</button>
+        </div>
+      </div>
+    </template>
+     <template id="select-option-template"><option></option></template>
+     <script src="js/content-store.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Login Pengelola | Ma'had Al-Firqoh An-Najiyah</title>
+    <link rel="icon" href="assets/BADGE__2__1a6716d8.png">
+    <link rel="stylesheet" href="css/portal.css">
+    
+    
+    <link rel="stylesheet" href="css/loader.css">
+    <script src="js/loader.js" defer></script>
+  </head>
+  <body data-auth="login">
+    <div class="site-loader" hidden aria-hidden="true" data-site-loader><img class="site-loader-logo" src="assets/BADGE__2__1a6716d8.png" alt="" width="88" height="88"><div class="site-loader-brand"><strong>MA'HAD TAHFIDZUL QUR'AN</strong><span>AL-FIRQOH AN-NAJIYAH MALANG</span></div><div class="site-loader-progress"><div class="site-loader-track"><div class="site-loader-fill"></div></div><div class="site-loader-meta"><span class="site-loader-status">LOADING...</span><span class="site-loader-percent">0%</span></div></div></div>
+    <main class="auth-layout">
+      <aside class="auth-story">
+        <a class="brand" href="index.html">
+          <img src="assets/BADGE__2__1a6716d8.png" alt="Logo Ma’had">
+          <div>
+            <strong>MA’HAD TAHFIDZUL QUR’AN<br>AL-FIRQOH AN-NAJIYAH</strong><span>MALANG</span>
+          </div>
+        </a>
+        <div>
+          <h2>
+            Mengelola informasi.<br><span>Menumbuhkan inspirasi.</span>
+          </h2>
+          <p>
+            Satu ruang untuk berbagi kabar ma’had, mengapresiasi karya santri, dan merawat jejak pembelajaran.
+          </p>
+        </div>
+        <footer>
+          Portal Pengelola • Ma’had Al-Firqoh An-Najiyah Malang
+        </footer>
+      </aside>
+      <section class="auth-main">
+        <div class="auth-box">
+          <a class="auth-back" href="index.html">← Kembali ke Beranda</a>
+          <h1>
+            Login Pengelola
+          </h1>
+          <p>
+            Masuk untuk mengelola konten website Ma’had Al-Firqoh An-Najiyah.
+          </p>
+          <form id="auth-form">
+            <div class="form-field">
+              <label for="email">Alamat email</label><input id="email" name="email" type="email" placeholder="admin@alfirqohannajiyah.sch.id" autocomplete="username" required>
+            </div>
+            <div class="form-field">
+              <label for="password">Password</label>
+              <div class="password-wrap">
+                <input id="password" name="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required><button type="button" data-password="password" aria-label="Tampilkan password">Lihat</button>
+              </div>
+            </div>
+            <div class="form-options">
+              <label class="check"><input type="checkbox" id="remember" name="remember"> Ingat saya</label><a class="link" href="lupa-password.html">Lupa password?</a>
+            </div>
+            <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+            <button type="submit" class="btn full auth-login-submit"><span>Masuk</span><span class="login-arrow" aria-hidden="true">→</span></button>
+          </form>
+          <aside class="demo-note" aria-label="Informasi akun demo">
+            <strong>Akun demo pengelola</strong><span>Email: admin@alfirqohannajiyah.sch.id</span><span>Password: Admin123!</span><small>Data dan sesi demo hanya tersimpan di browser ini.</small>
+          </aside>
+          <div class="auth-caption">
+            © 2026 Ma’had Al-Firqoh An-Najiyah
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="js/content-store.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+.settings-nav-label {
+  margin-top: 24px;
+}
+
+.settings-tabs {
+  display: flex;
+  gap: 8px;
+  margin: -4px 0 20px;
+  padding: 5px;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid #e8e2ee;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.settings-tabs a {
+  padding: 9px 16px;
+  border-radius: 7px;
+  color: #647084;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.settings-tabs a:hover {
+  background: #f8f5fb;
+  color: #581c87;
+}
+
+.settings-tabs a[aria-current="page"] {
+  background: #f0e7f9;
+  color: #581c87;
+}
+
+.settings-tabs + .panel .panel-heading {
+  min-height: 78px;
+}
+
+.settings-tabs + .panel td {
+  vertical-align: middle;
+}
+
+.settings-tabs + .panel td code {
+  border-radius: 5px;
+  padding: 4px 7px;
+  background: #f5f1f8;
+  color: #693e82;
+  font-size: 11px;
+}
+
+.settings-tabs + .panel td strong {
+  color: #25233a;
+}
+
+.settings-tabs + .panel td:nth-child(2) {
+  max-width: 440px;
+  white-space: normal;
+}
+
+.settings-tabs + .panel .badge {
+  white-space: nowrap;
+}
+
+.permission-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 4px 0 20px;
+  padding: 15px;
+  border: 1px solid #e6e0eb;
+  border-radius: 9px;
+}
+
+.permission-options legend {
+  padding: 0 6px;
+  color: #51465e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.permission-options .check {
+  align-items: flex-start;
+  padding: 10px;
+  border-radius: 7px;
+  background: #faf8fc;
+}
+
+.permission-options .check input {
+  width: auto;
+  margin-top: 2px;
+  accent-color: #7e22ce;
+}
+
+.permission-options .check span {
+  display: grid;
+  gap: 3px;
+}
+
+.permission-options .check strong {
+  font-size: 11px;
+}
+
+.permission-options .check small {
+  color: #7b7485;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.confirm-copy {
+  padding: 24px 26px;
+}
+
+.confirm-copy p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.btn.danger {
+  background: #be123c;
+}
+
+.sidebar {
+  overflow-y: auto;
+}
+
+@media (max-width: 767px) {
+  .settings-tabs {
+    width: 100%;
+  }
+
+  .settings-tabs a {
+    flex: 1;
+    padding-inline: 8px;
+    text-align: center;
+  }
+
+  .settings-tabs + .panel .table-scroll table {
+    min-width: 680px;
+  }
+
+  .permission-options {
+    grid-template-columns: 1fr;
+  }
+}

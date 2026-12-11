@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="assets/BADGE__2__1a6716d8.png">
+    <link rel="apple-touch-icon" href="assets/BADGE__2__1a6716d8.png">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard Pengelola | Ma’had Al-Firqoh An-Najiyah</title>
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="css/dashboard-settings.css">
+    <link rel="stylesheet" href="css/dashboard-editor.css">
+    
+    
+    <link rel="stylesheet" href="css/loader.css">
+    <script src="js/loader.js" defer></script>
+  </head>
+  <body data-section="karya">
+    <div class="site-loader" hidden aria-hidden="true" data-site-loader><img class="site-loader-logo" src="assets/BADGE__2__1a6716d8.png" alt="" width="88" height="88"><div class="site-loader-brand"><strong>MA'HAD TAHFIDZUL QUR'AN</strong><span>AL-FIRQOH AN-NAJIYAH MALANG</span></div><div class="site-loader-progress"><div class="site-loader-track"><div class="site-loader-fill"></div></div><div class="site-loader-meta"><span class="site-loader-status">LOADING...</span><span class="site-loader-percent">0%</span></div></div></div>
+    <div id="app">
+      <div class="app-shell">
+        <aside class="sidebar">
+          <a class="brand" href="index.html">
+            <img src="assets/BADGE__2__1a6716d8.png" alt="Logo Ma’had">
+            <div>
+              <strong>AL-FIRQOH AN-NAJIYAH</strong><span>PORTAL PENGELOLA</span>
+            </div>
+          </a>
+          <div class="nav-label">
+            MENU UTAMA
+          </div>
+          <nav class="side-nav" aria-label="Menu dashboard">
+            <a href="dashboard.html" data-section="dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-layout-dashboard" aria-hidden="true">
+              <rect width="7" height="9" x="3" y="3" rx="1"></rect>
+              <rect width="7" height="5" x="14" y="3" rx="1"></rect>
+              <rect width="7" height="9" x="14" y="12" rx="1"></rect>
+              <rect width="7" height="5" x="3" y="16" rx="1"></rect>
+            </svg>Dashboard</a><a href="dashboard-kategori.html" data-section="kategori"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-layers" aria-hidden="true">
+              <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path>
+              <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+              <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+            </svg>Kategori Karya</a><a href="dashboard-karya.html" data-section="karya"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-images" aria-hidden="true">
+              <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16"></path>
+              <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"></path>
+              <circle cx="13" cy="7" r="1" fill="currentColor"></circle>
+              <rect x="8" y="2" width="14" height="14" rx="2"></rect>
+            </svg>Karya Siswa</a><a href="dashboard-berita.html" data-section="berita"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-newspaper" aria-hidden="true">
+              <path d="M15 18h-5"></path>
+              <path d="M18 14h-8"></path>
+              <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path>
+              <rect width="8" height="4" x="10" y="6" rx="1"></rect>
+            </svg>Berita</a>
+            <div class="nav-label settings-nav-label">
+              PENGATURAN
+            </div>
+            <a href="dashboard-permission.html" data-section="permission"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-key-round" aria-hidden="true">
+              <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"></path>
+              <circle cx="16.5" cy="7.5" r=".5" fill="currentColor"></circle>
+            </svg>Permission</a><a href="dashboard-role.html" data-section="role"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-shield-check" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>Role</a><a href="dashboard-user.html" data-section="user"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon lucide lucide-users" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+            </svg>User</a>
+          </nav>
+          <div class="sidebar-bottom">
+            <a href="index.html">↗ Lihat Website</a><button id="logout" type="button">↪ Keluar dari Akun</button>
+            <p class="sidebar-note">
+              Mode demo • Penyimpanan lokal
+            </p>
+          </div>
+        </aside>
+        <div class="dashboard-body">
+          <header class="topbar">
+            <div class="topbar-left">
+              <button class="mobile-sidebar" type="button" aria-label="Buka menu dashboard" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true">
+                <path d="M4 5h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 19h16"></path>
+              </svg></button><span class="topbar-title">Portal Pengelola <span class="topbar-divider">/</span><span id="topbar-current">Dashboard</span></span>
+            </div>
+            <div class="topbar-right">
+              <a href="index.html" class="small muted">Lihat website ↗</a>
+              <div class="user-block">
+                <div class="avatar">
+                  AD
+                </div>
+                <div>
+                  <strong>Administrator</strong><small>Pengelola Ma’had</small>
+                </div>
+              </div>
+            </div>
+          </header>
+          <main id="main" class="dashboard-content">
+            <header class="page-heading">
+              <div>
+                <h1 id="page-title">
+                  Dashboard
+                </h1>
+                <p id="page-description">
+                  Ringkasan konten dan aktivitas publikasi ma’had.
+                </p>
+              </div>
+              <span id="page-date" class="small muted"></span><button id="page-add" class="btn" type="button" data-add hidden>＋ Tambah</button>
+            </header>
+            <div id="page-content">
+            </div>
+          </main>
+        </div>
+      </div>
+      <dialog class="editor" id="editor">
+      </dialog>
+      <div class="toast" id="toast" role="status" hidden>
+      </div>
+    </div>
+    <template id="listing-template">
+      <section class="panel">
+        <div class="table-tools">
+          <input id="content-search" class="search-input" type="search" aria-label="Cari konten" placeholder="Cari judul atau penulis…"><select id="content-filter" aria-label="Filter status"><option value="">Semua status</option><option value="published">Dipublikasikan</option><option value="draft">Draf</option></select>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th data-title-heading>
+                  JUDUL KONTEN
+                </th>
+                <th data-category-heading>
+                  KATEGORI
+                </th>
+                <th>
+                  STATUS
+                </th>
+                <th>
+                  TANGGAL
+                </th>
+                <th>
+                  AKSI
+                </th>
+              </tr>
+            </thead>
+            <tbody id="table-rows">
+            </tbody>
+          </table>
+        </div>
+        <div class="table-summary" id="table-summary">
+        </div>
+      </section>
+    </template>
+<template id="content-row-template">
+      <tr>
+        <td>
+          <div class="table-title">
+            <span class="table-thumb" aria-hidden="true" data-thumb><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true">
+              <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path>
+              <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+              <path d="M10 9H8"></path>
+              <path d="M16 13H8"></path>
+              <path d="M16 17H8"></path>
+            </svg></span><img class="table-thumb-image" alt="" hidden data-image>
+            <div>
+              <strong data-title></strong><small data-author></small>
+            </div>
+          </div>
+        </td>
+        <td>
+          <span data-kind></span><br><span class="muted small" data-category></span>
+        </td>
+        <td>
+          <span class="badge" data-status></span>
+        </td>
+        <td data-date>
+        </td>
+        <td>
+          <div class="actions">
+            <a class="action-edit" data-view hidden>Lihat</a><button class="action-edit" type="button" data-edit>Edit</button><button class="action-delete" type="button" data-delete>Hapus</button>
+          </div>
+        </td>
+      </tr>
+    </template>
+<template id="empty-row-template">
+      <tr>
+        <td data-cell>
+          <div class="empty">
+            <h3 data-title>
+            </h3>
+            <p data-message>
+            </p>
+          </div>
+        </td>
+      </tr>
+    </template>
+<template id="content-editor-template">
+      <div class="editor-heading">
+        <h2 data-dialog-title>
+        </h2>
+        <button type="button" data-close aria-label="Tutup formulir">×</button>
+      </div>
+      <form id="editor-form">
+        <div class="form-field">
+          <label for="field-title" data-title-label>Judul</label><input id="field-title" name="title" required maxlength="150">
+        </div>
+        <div class="form-row">
+          <div class="form-field" data-type-field>
+            <label for="field-type">Jenis karya</label><select id="field-type" name="type"><option value="gambar">Gambar</option><option value="artikel">Artikel</option><option value="tulisan">Tulisan</option></select>
+          </div>
+          <div class="form-field" data-author-field>
+            <label for="field-author">Penulis</label><input id="field-author" name="author" required maxlength="80">
+          </div>
+          <div class="form-field">
+            <label for="field-category">Kategori</label><select id="field-category" name="category" required></select>
+          </div>
+        </div>
+        <div class="form-field" data-works-author-field>
+          <label for="field-works-author">Nama siswa / pembuat karya</label><input id="field-works-author" name="author" maxlength="80">
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="field-date">Tanggal publikasi</label><input id="field-date" name="date" type="date" required>
+          </div>
+          <div class="form-field">
+            <label for="field-status">Status</label><select id="field-status" name="status"><option value="draft">Draf</option><option value="published">Dipublikasikan</option></select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="field-image">Gambar sampul</label><input id="field-image" name="image" placeholder="https://… atau assets/nama-gambar.jpg">
+          <p class="field-help">
+            Gunakan URL gambar atau unggah JPG, PNG, atau WebP (maks. 1 MB).
+          </p>
+          <input id="image-file" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Unggah gambar"><img class="image-preview" id="image-preview" hidden alt="Pratinjau gambar"><button type="button" class="link small" id="remove-image">Hapus gambar</button>
+        </div>
+        <div class="form-field">
+          <label for="field-content-editor" data-content-label>Isi konten</label>
+          <div class="rich-editor-shell">
+            <div class="rich-editor-toolbar" role="toolbar" aria-label="Pemformatan isi konten">
+              <button type="button" data-rich-command="undo" title="Urungkan" aria-label="Urungkan">↶</button><button type="button" data-rich-command="redo" title="Ulangi" aria-label="Ulangi">↷</button><span class="rich-editor-divider"></span><select class="rich-block-select" data-rich-block-format aria-label="Gaya paragraf"><option value="P">Teks biasa</option><option value="H1">Judul 1</option><option value="H2">Judul 2</option><option value="H3">Judul 3</option><option value="H4">Judul 4</option></select><span class="rich-editor-divider"></span><button type="button" data-rich-command="bold" title="Tebal" aria-label="Tebal"><strong>B</strong></button><button type="button" data-rich-command="italic" title="Miring" aria-label="Miring"><em>I</em></button><button type="button" data-rich-command="underline" title="Garis bawah" aria-label="Garis bawah"><u>U</u></button><span class="rich-editor-divider"></span><button type="button" data-rich-command="justifyLeft" title="Rata kiri" aria-label="Rata kiri"><svg viewBox="0 0 18 18" aria-hidden="true">
+<path d="M2 4h14M2 7h9M2 10h14M2 13h9"/>
+              </svg></button><button type="button" data-rich-command="justifyCenter" title="Rata tengah" aria-label="Rata tengah"><svg viewBox="0 0 18 18" aria-hidden="true">
+<path d="M2 4h14M4 7h10M2 10h14M4 13h10"/>
+              </svg></button><button type="button" data-rich-command="justifyRight" title="Rata kanan" aria-label="Rata kanan"><svg viewBox="0 0 18 18" aria-hidden="true">
+<path d="M2 4h14M7 7h9M2 10h14M7 13h9"/>
+              </svg></button><button type="button" data-rich-command="justifyFull" title="Rata kiri-kanan" aria-label="Rata kiri-kanan"><svg viewBox="0 0 18 18" aria-hidden="true">
+<path d="M2 4h14M2 7h14M2 10h14M2 13h14"/>
+              </svg></button><span class="rich-editor-divider"></span><button type="button" data-rich-command="insertUnorderedList" title="Daftar berpoin" aria-label="Daftar berpoin">•≡</button><button type="button" data-rich-command="insertOrderedList" title="Daftar bernomor" aria-label="Daftar bernomor">1≡</button><button type="button" data-rich-command="formatBlock" data-rich-value="BLOCKQUOTE" title="Kutipan" aria-label="Kutipan">❝</button><button type="button" data-rich-link title="Sisipkan tautan" aria-label="Sisipkan tautan">↗ Tautan</button>
+            </div>
+            <div id="field-content-editor" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Isi konten" spellcheck="true">
+            </div>
+            <textarea id="field-content" name="content" hidden></textarea>
+          </div>
+          <p class="field-help">
+            Gunakan toolbar untuk memformat teks. Tarik sudut kanan bawah editor untuk mengubah tingginya.
+          </p>
+        </div>
+        <div class="feedback" id="editor-feedback" role="status"></div>
+        <div class="editor-footer">
+          <button class="btn secondary" type="button" data-cancel>Batal</button><button class="btn" type="submit" data-submit-label>Simpan</button>
+        </div>
+      </form>
+    </template>
+<template id="delete-dialog-template">
+      <div class="editor-heading">
+        <h2 data-dialog-title>
+        </h2>
+        <button type="button" data-close aria-label="Tutup">×</button>
+      </div>
+      <div class="confirm-copy">
+        <p data-confirm-copy>
+        </p>
+        <div class="editor-footer">
+          <button type="button" class="btn secondary" data-cancel>Batal</button><button type="button" class="btn danger" data-confirm>Ya, Hapus</button>
+        </div>
+      </div>
+    </template>
+     <template id="select-option-template"><option></option></template>
+     <script src="js/content-store.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
